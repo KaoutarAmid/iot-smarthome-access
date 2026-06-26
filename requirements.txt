@@ -1,0 +1,9 @@
+# Dépendances du projet IoT Smart Home Access Control
+
+# Tests (obligatoire pour exécuter la suite pytest)
+pytest>=7.0
+
+# Couche MQTT réelle — OPTIONNELLE.
+# Non requise pour les tests ni la démo (FakeTransport est utilisé par défaut).
+# Décommentez pour vous connecter à un vrai broker MQTT :
+# paho-mqtt>=1.6
